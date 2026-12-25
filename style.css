@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.hero1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  margin-top: 50px;
+
+  img {
+    margin-right: 200px;
+  }
+  a {
+    text-decoration: none;
+    font-weight: 400px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 1);
+  }
+  button {
+    margin-left: 200px;
+    width: 161px;
+    height: 52px;
+    top: 36px;
+    left: 1209px;
+    border-radius: 6px;
+    background: rgba(0, 130, 244, 1);
+    color: white;
+    border: none;
+  }
+  .gtn {
+    color: rgba(0, 130, 244, 1);
+  }
+}
+.sec {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: -400px;
+  margin-left: 200px;
+  h2 {
+    font-weight: 400px;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+    color: rgba(0, 128, 253, 1);
+  }
+  h1 {
+    font-weight: 700px;
+    font-size: 60.55px;
+    line-height: 130%;
+    span {
+      font-weight: 700px;
+      font-size: 60.55px;
+      line-height: 130%;
+      color: rgba(0, 128, 253, 1);
+    }
+  }
+  p {
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 150%;
+  }
+}
+.min {
+  display: flex;
+  gap: 30px;
+  button {
+    width: 194px;
+    height: 63px;
+    top: 565px;
+    left: 224px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(0, 130, 244, 1);
+    color: white;
+    font-weight: 500px;
+    font-size: 20px;
+  }
+  .btn {
+    background-color: white;
+    border: 0.5px solid rgba(0, 130, 244, 1);
+  }
+}
+.hour {
+  display: flex;
+  justify-content: end;
+  margin-top: 100px;
+  margin-right: 200px;
+}
+.car {
+  margin-left: 250px;
+}
+.byd {
+  position: relative;
+  margin-top: 200px;
+}
+.bmw {
+  position: absolute;
+  top: 50px;
+  right: 1040px;
+}
+.mers {
+  display: flex;
+  flex-direction: column;
+  margin-left: 600px;
+  margin-top: -350px;
+  gap: 20px;
+  h2 {
+    font-weight: 500px;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    color: rgba(0, 130, 244, 1);
+  }
+  h1 {
+    font-weight: 700px;
+    font-size: 49px;
+    line-height: 130%;
+    letter-spacing: 0%;
+  }
+  p {
+    font-weight: 400px;
+    font-size: 20px;
+    line-height: 150%;
+    color: rgba(0, 0, 0, 1);
+  }
+  button {
+    width: 193px;
+    height: 63px;
+    top: 1249px;
+    left: 892px;
+    border-radius: 10px;
+    font-weight: 400px;
+    font-size: 20px;
+    border: none;
+    background: rgba(0, 130, 244, 1);
+    color: white;
+  }
+}
+.dog {
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+.cat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  h3 {
+    font-weight: 500px;
+    font-size: 28px;
+    line-height: 130%;
+    margin-top: 40px;
+  }
+  p {
+    font-weight: 400px;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+    color: rgba(0, 0, 0, 1);
+  }
+}
+.cow {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 50px;
+}
+.fone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 350px;
+  margin-top: 100px;
+  h1 {
+    font-weight: 500px;
+    font-size: 48.44px;
+    line-height: 150%;
+  }
+}
+.fit {
+  width: 420px;
+  height: 283px;
+  left: 230px;
+  border-radius: 10px;
+  border-width: 1px;
+  box-shadow: 0px 0px 7px 4px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 130, 244, 1);
+  position: relative;
+}
+.hit {
+  width: 62px;
+  height: 283px;
+  top: 2328px;
+  left: 230px;
+  background: rgba(0, 130, 244, 1);
+
+  img {
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 20px;
+  }
+}
+.tip {
+  position: absolute;
+  top: 30px;
+  left: 130px;
+  p {
+    font-weight: 400px;
+    font-size: 20px;
+    line-height: 150%;
+  }
+  h4 {
+    position: absolute;
+    top: 200px;
+    left: 45px;
+    color: rgba(0, 0, 0, 1);
+    font-weight: 40;
+  }
+}
+.jip {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 160px;
+  h4 {
+  }
+}
+.bit {
+  display: flex;
+  gap: 70px;
+  margin-top: 80px;
+}
+.block {
+  width: 1600px;
+  height: 338px;
+  top: 2761px;
+  background: rgba(232, 236, 255, 0.3);
+}
+.basket {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  gap: 20px;
+  h1 {
+    font-weight: 500;
+    font-size: 31.25px;
+    text-align: right;
+    color: rgba(5, 138, 255, 1);
+    margin-top: 100px;
+  }
+  h3 {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+  }
+}
+.ball {
+  width: 487px;
+  height: 82px;
+  top: 2941px;
+  left: 556px;
+  border-radius: 10px;
+  border-width: 1px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid rgba(5, 138, 255, 1);
+  p {
+    font-weight: 400;
+    font-size: 20px;
+  }
+  button {
+    width: 102px;
+    height: 52px;
+    top: 2956px;
+    left: 916px;
+    border-radius: 10px;
+    background: rgba(0, 130, 244, 1);
+    color: white;
+    border: none;
+    margin-left: 130px;
+  }
+}
+.big {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 80px;
+}
+.litle {
+  h3 {
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 10px;
+  }
+}
+.midle {
+  h2 {
+    font-weight: 600;
+    font-size: 25px;
+    color: rgba(0, 0, 0, 1);
+  }
+  h3 {
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 1);
+    margin-top: 10px;
+  }
+}
+.mall {
+  width: 1600px;
+  height: 120px;
+  top: 3428px;
+  background: linear-gradient(
+    180deg,
+    #058aff 0%,
+    rgba(57, 55, 206, 0.87) 97.91%
+  );
+  margin-top: 50px;
+}
+.tir {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  h2 {
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+    margin-top: 50px;
+  }
+  button {
+    width: 131px;
+    height: 52px;
+    top: 3462px;
+    left: 1239px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(60, 97, 225, 1);
+    margin-top: 40px;
+  }
+  img{
+    margin-top: 40px;
+    margin-left: 50px;
+  }
+}
